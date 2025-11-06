@@ -1,0 +1,8 @@
+Video URL:
+https://mrog3150.github.io/player/?list=https://raw.githubusercontent.com/mrog3150/ecc6dcbbb60c18ec/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://mrog3150.github.io/player/?list=https://raw.githubusercontent.com/mrog3150/ecc6dcbbb60c18ec/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/q33WrNZs/Toonworld4all-Turning-Mecard-S01-E31-Dana-vs-Dabi-720p-x264-Dual-Audio-thumbnail.jpg
